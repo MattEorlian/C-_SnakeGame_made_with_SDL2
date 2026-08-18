@@ -1,0 +1,2 @@
+D:\Program\msys2\mingw64\bin\ar.exe qc libmy_event_lib.a CMakeFiles/my_event_lib.dir/my_event.cpp.obj
+D:\Program\msys2\mingw64\bin\ranlib.exe libmy_event_lib.a

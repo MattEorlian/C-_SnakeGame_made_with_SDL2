@@ -1,0 +1,2 @@
+D:\Program\msys2\mingw64\bin\ar.exe qc libsnake_lib.a CMakeFiles/snake_lib.dir/snake.cpp.obj CMakeFiles/snake_lib.dir/snakeDirUpdater.cpp.obj
+D:\Program\msys2\mingw64\bin\ranlib.exe libsnake_lib.a

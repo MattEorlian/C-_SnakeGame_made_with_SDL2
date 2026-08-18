@@ -17,10 +17,10 @@
 #include "logic.h"
 
 namespace game_index{
-    const int grid_width = 40;//一格宽度
-    const int grid_height = 40;//一格高度
-    int grid_row = 10;//每行格子数
-    int grid_col = 10;//每列格子数
+    const int grid_width = 20;//一格宽度
+    const int grid_height = 20;//一格高度
+    int grid_row = 20;//每行格子数
+    int grid_col = 20;//每列格子数
     int update_time = 100;//更新蛇的位置的时间
     int init_snake_len = 3;//蛇的初始长度
     const SDL_KeyCode key_for_up = SDLK_UP;

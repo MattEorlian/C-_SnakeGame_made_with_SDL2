@@ -1,0 +1,2 @@
+D:\Program\msys2\mingw64\bin\ar.exe qc libmy_func_lib.a CMakeFiles/my_func_lib.dir/my_func.cpp.obj
+D:\Program\msys2\mingw64\bin\ranlib.exe libmy_func_lib.a

@@ -1,0 +1,86 @@
+[
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\snake.dir\\includes_CXX.rsp -g -o CMakeFiles\\snake.dir\\main.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\main.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/main.cpp",
+  "output": "CMakeFiles/snake.dir/main.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/mylib/my_window",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\my_window_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\my_window_lib.dir\\my_window.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\mylib\\my_window\\my_window.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/mylib/my_window/my_window.cpp",
+  "output": "mylib/my_window/CMakeFiles/my_window_lib.dir/my_window.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/mylib/my_func",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\my_func_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\my_func_lib.dir\\my_func.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\mylib\\my_func\\my_func.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/mylib/my_func/my_func.cpp",
+  "output": "mylib/my_func/CMakeFiles/my_func_lib.dir/my_func.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/mylib/my_surface",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\my_surface_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\my_surface_lib.dir\\my_surface.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\mylib\\my_surface\\my_surface.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/mylib/my_surface/my_surface.cpp",
+  "output": "mylib/my_surface/CMakeFiles/my_surface_lib.dir/my_surface.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/mylib/my_surface",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\my_surface_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\my_surface_lib.dir\\func.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\mylib\\my_surface\\func.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/mylib/my_surface/func.cpp",
+  "output": "mylib/my_surface/CMakeFiles/my_surface_lib.dir/func.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/mylib/my_event",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\my_event_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\my_event_lib.dir\\my_event.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\mylib\\my_event\\my_event.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/mylib/my_event/my_event.cpp",
+  "output": "mylib/my_event/CMakeFiles/my_event_lib.dir/my_event.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/snake",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\snake_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\snake_lib.dir\\snake.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\snake\\snake.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/snake/snake.cpp",
+  "output": "snake/CMakeFiles/snake_lib.dir/snake.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/snake",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\snake_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\snake_lib.dir\\snakeDirUpdater.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\snake\\snakeDirUpdater.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/snake/snakeDirUpdater.cpp",
+  "output": "snake/CMakeFiles/snake_lib.dir/snakeDirUpdater.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/render",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\render_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\render_lib.dir\\renderer.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\render\\renderer.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/render/renderer.cpp",
+  "output": "render/CMakeFiles/render_lib.dir/renderer.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/render",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\render_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\render_lib.dir\\renderer_snakeNode.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\render\\renderer_snakeNode.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/render/renderer_snakeNode.cpp",
+  "output": "render/CMakeFiles/render_lib.dir/renderer_snakeNode.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/render",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\render_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\render_lib.dir\\renderer_snake.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\render\\renderer_snake.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/render/renderer_snake.cpp",
+  "output": "render/CMakeFiles/render_lib.dir/renderer_snake.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/render",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\render_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\render_lib.dir\\renderer_candy.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\render\\renderer_candy.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/render/renderer_candy.cpp",
+  "output": "render/CMakeFiles/render_lib.dir/renderer_candy.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/candy",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\candy_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\candy_lib.dir\\candy.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\candy\\candy.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/candy/candy.cpp",
+  "output": "candy/CMakeFiles/candy_lib.dir/candy.cpp.obj"
+},
+{
+  "directory": "D:/VSC++ Dev/C++ Snake/build/logic",
+  "command": "D:\\Program\\msys2\\mingw64\\bin\\g++.exe  @CMakeFiles\\logic_lib.dir\\includes_CXX.rsp -g -o CMakeFiles\\logic_lib.dir\\logic.cpp.obj -c \"D:\\VSC++ Dev\\C++ Snake\\logic\\logic.cpp\"",
+  "file": "D:/VSC++ Dev/C++ Snake/logic/logic.cpp",
+  "output": "logic/CMakeFiles/logic_lib.dir/logic.cpp.obj"
+}
+]

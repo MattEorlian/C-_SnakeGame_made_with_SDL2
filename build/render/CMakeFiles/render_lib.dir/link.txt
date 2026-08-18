@@ -1,2 +1,0 @@
-D:\Program\msys2\mingw64\bin\ar.exe qc librender_lib.a CMakeFiles/render_lib.dir/renderer.cpp.obj CMakeFiles/render_lib.dir/renderer_snakeNode.cpp.obj CMakeFiles/render_lib.dir/renderer_snake.cpp.obj CMakeFiles/render_lib.dir/renderer_candy.cpp.obj
-D:\Program\msys2\mingw64\bin\ranlib.exe librender_lib.a

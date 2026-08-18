@@ -1,2 +1,0 @@
-D:\Program\msys2\mingw64\bin\ar.exe qc liblogic_lib.a CMakeFiles/logic_lib.dir/logic.cpp.obj
-D:\Program\msys2\mingw64\bin\ranlib.exe liblogic_lib.a

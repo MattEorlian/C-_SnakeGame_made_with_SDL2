@@ -1,2 +1,0 @@
-D:\Program\msys2\mingw64\bin\ar.exe qc libcandy_lib.a CMakeFiles/candy_lib.dir/candy.cpp.obj
-D:\Program\msys2\mingw64\bin\ranlib.exe libcandy_lib.a

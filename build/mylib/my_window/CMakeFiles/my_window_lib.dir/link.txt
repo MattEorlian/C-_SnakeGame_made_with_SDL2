@@ -1,0 +1,2 @@
+D:\Program\msys2\mingw64\bin\ar.exe qc libmy_window_lib.a CMakeFiles/my_window_lib.dir/my_window.cpp.obj
+D:\Program\msys2\mingw64\bin\ranlib.exe libmy_window_lib.a

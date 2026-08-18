@@ -1,0 +1,2 @@
+D:\Program\msys2\mingw64\bin\ar.exe qc libmy_surface_lib.a CMakeFiles/my_surface_lib.dir/my_surface.cpp.obj CMakeFiles/my_surface_lib.dir/func.cpp.obj
+D:\Program\msys2\mingw64\bin\ranlib.exe libmy_surface_lib.a
